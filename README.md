@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Adarsh 👋
 
-<!--
-**adarshmishra210407-cmd/adarshmishra210407-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Artificial Intelligence & Data Science  
+💻 Currently learning:
+- Data Structures & Algorithms
+- Python, C++, C
+- Machine Learning basics
 
-Here are some ideas to get you started:
+🛠 Tech Stack:
+- Languages: Python, C++
+- Tools: Git, GitHub, VS Code
+- Learning Tools: Google AI Studio 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Goals:
+- Build real-world projects
+- Participate in hackathons
+- Improve problem-solving skills
